@@ -3,6 +3,8 @@ name: find-animation-opportunities
 description: Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks "what could be animated here?" or wants to "make this feel more alive". For fixing existing animations, use improve-animations or review-animations instead.
 ---
 
+> 원본: github.com/emilkowalski/skills `find-animation-opportunities` (MIT License, Emil Kowalski). 본문은 원문 그대로 옮겼다. 결과 보고는 한국어로 쓴다. 아임웹 같은 노코드 사이트에서는 `file:line` 대신 페이지와 위젯 ID로 위치를 적는다.
+
 # Finding Animation Opportunities
 
 ## Initial Response

@@ -1,0 +1,24 @@
+{
+  "name": "emil-skills",
+  "owner": {
+    "name": "greencar-uxd"
+  },
+  "metadata": {
+    "description": "Fork of emilkowalski/skills. Only the skills listed here are installed."
+  },
+  "plugins": [
+    {
+      "name": "find-animation-opportunities",
+      "source": "./",
+      "description": "Search a UI for places that should animate and reject everything that shouldn't, with exact values. Read-only.",
+      "author": {
+        "name": "Emil Kowalski"
+      },
+      "license": "MIT",
+      "skills": [
+        "./skills/find-animation-opportunities"
+      ],
+      "strict": false
+    }
+  ]
+}
