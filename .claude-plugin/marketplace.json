@@ -17,8 +17,7 @@
       "license": "MIT",
       "skills": [
         "./skills/find-animation-opportunities"
-      ],
-      "strict": false
+      ]
     }
   ]
 }
